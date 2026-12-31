@@ -1,0 +1,12 @@
+clear; clc; close all;
+figure('Name','A1 - Root Locus');
+num = [1 3];
+den = conv([1 0], conv([1 1], [1 4 16]));
+G = tf(num, den);
+rlocus(G);
+axis([-6 6 -6 6]);
+axis('square');
+title('A1: Root Locus');
+xlabel('Real Axis');
+ylabel('Imaginary Axis');
+grid on;

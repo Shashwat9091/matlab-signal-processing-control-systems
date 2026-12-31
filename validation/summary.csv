@@ -1,0 +1,16 @@
+check,value,unit,status
+continuous convolution commutativity error,5.329070518e-15,,PASS
+continuous convolution energy,591.5822142,,PASS
+discrete convolution commutativity error,0,,PASS
+discrete convolution energy,2291,,PASS
+Fourier series RMSE at 8 harmonics,0.1122687988,,PASS
+Fourier series RMSE at 50 harmonics,0.04557886512,,PASS
+centered odd FFT DC bin,0,Hz,PASS
+centered FFT round-trip maximum error,7.105427358e-15,,PASS
+band-limited reconstruction RMSE at 8 rad/s,0.5047055624,,PASS
+band-limited reconstruction RMSE at 80 rad/s,0.155173823,,PASS
+Laplace inverse maximum error,4.440892099e-16,,PASS
+Laplace rightmost pole real part,-8,,PASS
+Laplace transform at s=2 absolute error,4.163336342e-16,,PASS
+second-order overshoot,9.478003687,%,PASS
+mass-spring initial displacement,0.1,m,PASS

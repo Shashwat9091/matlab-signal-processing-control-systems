@@ -1,0 +1,17 @@
+clear; clc; close all;
+wn_sq = 25;
+den_base = [1 6 25];
+sys_base = tf(wn_sq, den_base);
+sys_pole = tf(wn_sq, conv(den_base, [0.1 1]));
+sys_zero = tf([5 25], den_base);
+figure;
+step(sys_base, 'b', sys_pole, 'r--', sys_zero, 'g-.');
+title('Effect of Adding Pole/Zero on Step Response');
+legend('Base System', 'Added Pole (s=-10)', 'Added Zero (s=-5)');
+grid on;
+fprintf('--- Base System Characteristics ---\n');
+info = stepinfo(sys_base);
+fprintf('Rise Time: %.4f s\n', info.RiseTime);
+fprintf('Settling Time: %.4f s\n', info.SettlingTime);
+fprintf('Peak Time: %.4f s\n', info.PeakTime);
+fprintf('Overshoot: %.2f%%\n', info.Overshoot);
